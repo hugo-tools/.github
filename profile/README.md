@@ -33,12 +33,24 @@ when they don't need to change.
 [![Latest release](https://img.shields.io/github/v/release/hugo-tools/hugo-studio?include_prereleases&display_name=tag&color=blue)](https://github.com/hugo-tools/hugo-studio/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/hugo-tools/hugo-studio/blob/main/LICENSE)
 
+### [wp2static](https://github.com/hugo-tools/wp2static) — WordPress → Hugo / Jekyll migration
+
+A Python tool that streams a `mysqldump` of a WordPress site and emits
+a Hugo or Jekyll content tree on the other side: posts and pages with
+proper front matter, `[caption]` / `[gallery]` / FinalTiles
+shortcodes resolved to first-class gallery directives, Elementor
+content rendered to plain HTML, optional theme scaffolding (PHP →
+Liquid for Jekyll, PHP → `html/template` for Hugo). Distributed as a
+GHCR container so you can run it without cloning or building.
+
+[![Container](https://img.shields.io/badge/ghcr.io-hugo--tools%2Fwp2static-24c8db)](https://github.com/hugo-tools/wp2static/pkgs/container/wp2static)
+
 ### Coming soon
 
 - **hugo-studio-plugins** — a Hugo-powered marketplace of community
-  plugins (custom tabs, field renderers, data-format handlers,
-  shortcode pickers). Each plugin is just an entry in a Hugo content
-  tree; the editor browses the marketplace's JSON feed.
+  plugins for the editor (custom tabs, field renderers, data-format
+  handlers, shortcode pickers). Each plugin is just an entry in a
+  Hugo content tree; the editor browses the marketplace's JSON feed.
 - **Individual plugins** — small repos under this org that demonstrate
   the plugin API and serve as scaffolds for new ones.
 
